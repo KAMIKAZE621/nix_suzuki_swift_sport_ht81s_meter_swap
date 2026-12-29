@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suzuki Swift Sport HT81S Monster M18 Turbo - Content Manager CUP Registry</title>
+  <style>
+    :root {
+      --bg: #0f1318;
+      --card: #171d25;
+      --border: #2a3442;
+      --text: #e9eef5;
+      --muted: #9aa7b8;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --success: #16a34a;
+      --success-hover: #15803d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", sans-serif;
+      background: radial-gradient(circle at top right, #1e2a3a 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      padding: 32px 16px;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+    h1 { margin: 0 0 8px; font-size: 1.65rem; }
+    h2 { margin: 0 0 12px; font-size: 1.15rem; color: #dbeafe; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 18px; }
+    .badge {
+      display: inline-block;
+      background: rgba(59, 130, 246, 0.2);
+      border: 1px solid rgba(59, 130, 246, 0.5);
+      color: #bfdbfe;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-success { background: var(--success); color: #fff; }
+    .btn-success:hover { background: var(--success-hover); }
+    .btn-secondary { background: transparent; color: var(--text); border-color: var(--border); }
+    .btn-secondary:hover { border-color: #64748b; }
+    .copy-row {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .copy-row input {
+      flex: 1;
+      background: #0c1015;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-family: Consolas, Monaco, monospace;
+      font-size: 0.88rem;
+    }
+    pre {
+      background: #0c1015;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-family: Consolas, Monaco, "Yu Gothic UI", monospace;
+      font-size: 0.88rem;
+      margin: 0;
+    }
+    ol { margin: 8px 0 0; padding-left: 20px; color: var(--muted); }
+    ol li { margin-bottom: 6px; }
+    code {
+      background: #0c1015;
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 0.88em;
+      color: #e2e8f0;
+    }
+    .footer { color: var(--muted); font-size: 0.85rem; text-align: center; margin-top: 24px; }
+    .footer a { color: #93c5fd; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Suzuki Swift Sport HT81S Monster M18 Turbo <span class="badge">v1.05</span></h1>
+      <div class="meta">Car ID: <code>nix_suzuki_swift_sport_ht81s_meter_swap</code> &middot; Author: HAL</div>
+      <p>Assetto Corsa Content Manager (CM) 向けの更新通知レジストリ（CUP）およびダウンロードページです。<br>
+      Register this CUP URL in Content Manager to receive update notifications when a new version is released.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="acmanager://cup/registry?url=https%3A%2F%2Fkamikaze621.github.io%2Fnix_suzuki_swift_sport_ht81s_meter_swap%2Fcup">Content Manager に更新通知を登録（1クリック）</a>
+        <a class="btn btn-success" href="https://github.com/KAMIKAZE621/nix_suzuki_swift_sport_ht81s_meter_swap/releases/latest/download/nix_suzuki_swift_sport_ht81s_meter_swap.7z">最新アーカイブ (.7z) をダウンロード</a>
+        <a class="btn btn-secondary" href="https://github.com/KAMIKAZE621/nix_suzuki_swift_sport_ht81s_meter_swap/releases/tag/v1.05">v1.05 リリース詳細</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>CUP レジストリ URL（手動登録用 / Manual Setup）</h2>
+      <div class="copy-row">
+        <input id="cup-url" type="text" readonly value="https://kamikaze621.github.io/nix_suzuki_swift_sport_ht81s_meter_swap/cup">
+        <button class="btn btn-secondary" type="button" onclick="copyCupUrl()">Copy</button>
+      </div>
+      <ol>
+        <li>上の「Content Manager に更新通知を登録」ボタンをクリックし、確認ダイアログで <strong>Yes</strong> を選択します。</li>
+        <li>手動登録する場合は Content Manager の <code>Settings → Content Manager → Content → CUP → Registries</code> に上記 URL を改行区切りで追記してください。</li>
+        <li>更新通知が出たらクリックすると、GitHub Releases のダウンロードページがブラウザで開きます。</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>最新バージョン変更履歴 / Changelog (v1.05)</h2>
+      <pre>## v1.05 変更点 / Changelog
+
+- **LOD B / C / D 再生成**: 最新の改造済み LOD_0 モデルから `lod_b` / `lod_c` / `lod_d` を再生成し、遠距離・マルチプレイ時に旧エアロ／バンパー／マフラー／ブレーキパーツが再表示される不具合を修正
+- **全 55 個の `.ini` 精査・修正**: 重複セクション/キー、構文ミス、参照切れ（ノード/LUT/マテリアル）、二重減光、回転数/ステアリング/リム設定の不整合を解消
+- **LINK MXG Strada 7 メーター最適化 &amp; 警告灯連動**:
+  - 900 枚の大型 PNG 針画像を廃止し、ゼロ VRAM のベクター針描画へ置き換えてラグ・カクつきを改善
+  - 下部 12 個の警告灯を `ac.StateCar`（ABS/TC、バッテリー、油圧、エンジン、燃料、ブレーキ/サイドブレーキ、水温、ワイパー、ドア/ピット）と実車連動化
+- **ピットセットアップ拡張**: 1〜5速ギヤ比、ファイナル、LSD（Power / Coast / Preload）、高速ダンパー、サスペンションストローク/パッカー、レブリミット調整を追加
+- **ヘッドライト外カバーガラス改善**: `glass_headlight`（`head_light_glass_cover` / `.003`）の実走行時の白濁を低減
+- **無劣化軽量化**: 不要テクスチャ・未使用 KN5・重複スキンファイルの整理により容量を `901.49 MB → 350.27 MB`（`-551.23 MB`）へ削減
+- **Content Manager 更新通知（CUP）対応**: `ui_car.json` の `url` / `version` を更新し、GitHub Pages 自前 CUP レジストリと連携
+
+&gt; クリーンインストール推奨（旧バージョンフォルダを削除してから `.7z` を導入してください）。</pre>
+    </div>
+
+    <div class="footer">
+      <a href="https://github.com/KAMIKAZE621/nix_suzuki_swift_sport_ht81s_meter_swap">GitHub Repository</a> &middot;
+      <a href="https://github.com/KAMIKAZE621/nix_suzuki_swift_sport_ht81s_meter_swap/releases">All Releases</a> &middot;
+      <a href="https://kamikaze621.github.io/nix_suzuki_swift_sport_ht81s_meter_swap/cup">CUP JSON</a>
+    </div>
+  </div>
+  <script>
+    function copyCupUrl() {
+      const input = document.getElementById('cup-url');
+      input.select();
+      navigator.clipboard.writeText(input.value).catch(() => document.execCommand('copy'));
+    }
+  </script>
+</body>
+</html>
