@@ -1,9 +1,9 @@
 {
   "name": "Suzuki Swift Sport HT81S Monster M18 Turbo",
-  "version": "1.05",
+  "version": "1.06",
   "author": "HAL",
-  "changelog": "## v1.05 変更点 / Changelog\n\n- **LOD B / C / D 再生成**: 最新の改造済み LOD_0 モデルから `lod_b` / `lod_c` / `lod_d` を再生成し、遠距離・マルチプレイ時に旧エアロ／バンパー／マフラー／ブレーキパーツが再表示される不具合を修正\n- **全 55 個の `.ini` 精査・修正**: 重複セクション/キー、構文ミス、参照切れ（ノード/LUT/マテリアル）、二重減光、回転数/ステアリング/リム設定の不整合を解消\n- **LINK MXG Strada 7 メーター最適化 & 警告灯連動**:\n  - 900 枚の大型 PNG 針画像を廃止し、ゼロ VRAM のベクター針描画へ置き換えてラグ・カクつきを改善\n  - 下部 12 個の警告灯を `ac.StateCar`（ABS/TC、バッテリー、油圧、エンジン、燃料、ブレーキ/サイドブレーキ、水温、ワイパー、ドア/ピット）と実車連動化\n- **ピットセットアップ拡張**: 1〜5速ギヤ比、ファイナル、LSD（Power / Coast / Preload）、高速ダンパー、サスペンションストローク/パッカー、レブリミット調整を追加\n- **ヘッドライト外カバーガラス改善**: `glass_headlight`（`head_light_glass_cover` / `.003`）の実走行時の白濁を低減\n- **無劣化軽量化**: 不要テクスチャ・未使用 KN5・重複スキンファイルの整理により容量を `901.49 MB → 350.27 MB`（`-551.23 MB`）へ削減\n- **Content Manager 更新通知（CUP）対応**: `ui_car.json` の `url` / `version` を更新し、GitHub Pages 自前 CUP レジストリと連携\n\n> クリーンインストール推奨（旧バージョンフォルダを削除してから `.7z` を導入してください）。",
-  "informationUrl": "https://github.com/KAMIKAZE621/nix_suzuki_swift_sport_ht81s_meter_swap/releases/tag/v1.05",
+  "changelog": "## v1.06 変更点 / Changelog\n\n- **ホイール本体内蔵化 & `ozek.kn5` 撤廃**: `extension/ozek.kn5`（`[MODEL_REPLACEMENT_4]` 差し替え）を廃止し、OZ ホイールを `suzuki_swift_sport_ht81s.kn5` 本体へ完全統合（AC Garage 等でのホイール交換に対応）\n- **LOD B / C / D 刷新**: 新ホイール構成に合わせて `suzuki_swift_sport_ht81s_lod_b` / `lod_c` / `lod_d.kn5` を再構築（テクスチャ参照切れゼロ、LOD_0 ポリゴン数 `920,973 → 808,077 tris`）\n- **さらなる軽量化**: `extension/ozek.kn5`（`-10.20 MB`）削除および LOD 最適化により展開後容量を `350.27 MB → 339.68 MB` へ削減\n- **`data/proview_nodes.ini` 更新**: 最新モデルノード構成に同期\n\n> クリーンインストール推奨（旧バージョンに残る `extension/ozek.kn5` を削除してから導入してください）。",
+  "informationUrl": "https://github.com/KAMIKAZE621/nix_suzuki_swift_sport_ht81s_meter_swap/releases/tag/v1.06",
   "cleanInstallation": true,
   "limited": true,
   "active": true
